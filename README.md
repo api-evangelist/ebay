@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-eBay is a multinational e-commerce corporation that operates a website facilitating consumer-to-consumer and business-to-consumer sales through its online platform. Users can buy and sell a wide range of products, including electronics, fashion, collectibles, and more, in an auction-style or buy-it-now format. eBay provides a secure and user-friendly platform for sellers to reach a global audience and for buyers to access a vast selection of items.
+eBay is a multinational e-commerce corporation that operates a global online marketplace connecting millions of buyers and sellers. The platform enables consumer‑to‑consumer and business‑to‑consumer transactions across a vast array of product categories, including electronics, fashion, collectibles, home goods, and more. Users can purchase items via auction‑style listings or fixed‑price "Buy It Now" options, with robust search, recommendation, and payment features. eBay provides secure payment processing, buyer protection, and seller tools to manage inventory, shipping, and analytics, fostering a trusted environment for global commerce.
 
 **Areas:** Auctions · Commerce · Product · Marketplace · Fortune 500
 
@@ -130,7 +130,6 @@ Everything profiled for eBay is published on APIs.io rather than in this reposit
 - [eBay Shipping_fulfillment API](https://apis.io/apis/ebay/ebay-shipping-fulfillment-api/) — The Shipping_fulfillment API from eBay — 2 operation(s) for shipping_fulfillment.
 - [eBay Shipping_quote API](https://apis.io/apis/ebay/ebay-shipping-quote-api/) — The Shipping_quote API from eBay — 2 operation(s) for shipping_quote.
 - [eBay Signing_key API](https://apis.io/apis/ebay/ebay-signing-key-api/) — The Signing_key API from eBay — 2 operation(s) for signing_key.
-- [eBay Subscription API](https://apis.io/apis/ebay/ebay-subscription-api/) — The Subscription API from eBay — 7 operation(s) for subscription.
 - [eBay Task API](https://apis.io/apis/ebay/ebay-task-api/) — The Task API from eBay — 5 operation(s) for task.
 - [eBay Topic API](https://apis.io/apis/ebay/ebay-topic-api/) — The Topic API from eBay — 2 operation(s) for topic.
 - [eBay Traffic_report API](https://apis.io/apis/ebay/ebay-traffic-report-api/) — The Traffic_report API from eBay — 1 operation(s) for traffic_report.
@@ -138,6 +137,7 @@ Everything profiled for eBay is published on APIs.io rather than in this reposit
 - [eBay Transfer API](https://apis.io/apis/ebay/ebay-transfer-api/) — The Transfer API from eBay — 1 operation(s) for transfer.
 - [eBay User API](https://apis.io/apis/ebay/ebay-user-api/) — The User API from eBay — 1 operation(s) for user.
 - [eBay Video API](https://apis.io/apis/ebay/ebay-video-api/) — The Video API from eBay — 3 operation(s) for video.
+- [eBay Subscription API](https://apis.io/apis/ebay/ebay-subscription-api/) — The Subscription API from eBay, for subscription.
 
 ### Published properties
 
@@ -147,14 +147,16 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ebay Agentic Access](https://apis.io/agentic-access/ebay/ebay-agentic-access/)
+- [eBay Agentic Access](https://apis.io/agentic-access/ebay/ebay-agentic-access/)
 
-#### JSON Schema (471)
+#### JSON Schema (575)
 
 The data models the API reads and writes.
 
 - [AcceptPaymentDisputeRequest](https://apis.io/schemas/ebay/ebay-acceptpaymentdisputerequest/)
 - [Ad](https://apis.io/schemas/ebay/ebay-ad/)
+- [AddEvidencePaymentDisputeRequest](https://apis.io/schemas/ebay/ebay-add-evidence-payment-dispute-request/)
+- [AddEvidencePaymentDisputeResponse](https://apis.io/schemas/ebay/ebay-add-evidence-payment-dispute-response/)
 - [AddEvidencePaymentDisputeRequest](https://apis.io/schemas/ebay/ebay-addevidencepaymentdisputerequest/)
 - [AddEvidencePaymentDisputeResponse](https://apis.io/schemas/ebay/ebay-addevidencepaymentdisputeresponse/)
 - [AdditionalOption](https://apis.io/schemas/ebay/ebay-additionaloption/)
@@ -167,6 +169,7 @@ The data models the API reads and writes.
 - [AppliedPromotion](https://apis.io/schemas/ebay/ebay-appliedpromotion/)
 - [AppointmentDetails](https://apis.io/schemas/ebay/ebay-appointmentdetails/)
 - [Aspect](https://apis.io/schemas/ebay/ebay-aspect/)
+- [AspectMetadata](https://apis.io/schemas/ebay/ebay-aspect-metadata/)
 - [AspectConstraint](https://apis.io/schemas/ebay/ebay-aspectconstraint/)
 - [AspectDistribution](https://apis.io/schemas/ebay/ebay-aspectdistribution/)
 - [AspectGroup](https://apis.io/schemas/ebay/ebay-aspectgroup/)
@@ -175,16 +178,19 @@ The data models the API reads and writes.
 - [AspectValue](https://apis.io/schemas/ebay/ebay-aspectvalue/)
 - [AspectValueDistribution](https://apis.io/schemas/ebay/ebay-aspectvaluedistribution/)
 - [AttributeNameValue](https://apis.io/schemas/ebay/ebay-attributenamevalue/)
-- [AuthenticityGuaranteeProgram](https://apis.io/schemas/ebay/ebay-authenticityguaranteeprogram/)
-- [AuthenticityVerificationProgram](https://apis.io/schemas/ebay/ebay-authenticityverificationprogram/)
-- [AuthorizationRevocationData](https://apis.io/schemas/ebay/ebay-authorizationrevocationdata/)
-- …and 446 more published on APIs.io
+- …and 550 more published on APIs.io
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Ebay Structure](https://apis.io/json-structure/ebay/ebay-structure/)
+- [eBay Structure](https://apis.io/json-structure/ebay/ebay-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ebay Context](https://apis.io/jsonld/ebay/ebay-context/)
 
 #### Vocabulary (1)
 
@@ -223,43 +229,76 @@ Postman and Open Collection request collections.
 - [eBay Account Advertising_eligibility Listing API](https://apis.io/collections/ebay/open-ebay-listing-api/)
 - …and 39 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (64)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [eBay Advertising Eligibility Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-advertising-eligibility-api-phrasing-overlay/)
+- [eBay Bidding Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-bidding-api-phrasing-overlay/)
+- [eBay Category Tree Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-category-tree-api-phrasing-overlay/)
+- [eBay Charity Org Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-charity-org-api-phrasing-overlay/)
+- [eBay Config Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-config-api-phrasing-overlay/)
+- [eBay Country Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-country-api-phrasing-overlay/)
+- [eBay Custom Policy Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-custom-policy-api-phrasing-overlay/)
+- [eBay Customer Service Metric Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-customer-service-metric-api-phrasing-overlay/)
+- [eBay Customer Service Metric Task Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-customer-service-metric-task-api-phrasing-overlay/)
+- [eBay Deal Item Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-deal-item-api-phrasing-overlay/)
+- [eBay Destination Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-destination-api-phrasing-overlay/)
+- [eBay Event Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-event-api-phrasing-overlay/)
+- [eBay Event Item Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-event-item-api-phrasing-overlay/)
+- [eBay Fulfillment Policy Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-fulfillment-policy-api-phrasing-overlay/)
+- [eBay Guest Checkout Session Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-guest-checkout-session-api-phrasing-overlay/)
+- [eBay Guest Purchase Order Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-guest-purchase-order-api-phrasing-overlay/)
+- [eBay Inventory Item Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-inventory-item-api-phrasing-overlay/)
+- [eBay Inventory Item Group Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-inventory-item-group-api-phrasing-overlay/)
+- [eBay Inventory Task Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-inventory-task-api-phrasing-overlay/)
+- [eBay Item Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-item-api-phrasing-overlay/)
+- [eBay Item Sales Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-item-sales-api-phrasing-overlay/)
+- [eBay Item Summary Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-item-summary-api-phrasing-overlay/)
+- [eBay Kyc Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-kyc-api-phrasing-overlay/)
+- [eBay Language Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-language-api-phrasing-overlay/)
+- [eBay Listing Api Phrasing Overlay](https://apis.io/overlays/ebay/ebay-listing-api-phrasing-overlay/)
+- …and 39 more published on APIs.io
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [eBay — jsonschema rules](https://apis.io/rules/ebay/ebay-jsonschema-spectral-rules/)
+- [eBay API Rules](https://apis.io/rules/ebay/ebay-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ebay Authentication](https://apis.io/security/ebay/ebay-authentication/)
-- [Ebay Domain Security](https://apis.io/security/ebay/ebay-domain-security/)
+- [eBay Authentication](https://apis.io/security/ebay/ebay-authentication/)
+- [eBay Domain Security](https://apis.io/security/ebay/ebay-domain-security/)
+- [eBay Vulnerability Disclosure](https://apis.io/security/ebay/ebay-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Ebay Scopes](https://apis.io/scopes/ebay/ebay-scopes/)
+- [eBay Scopes](https://apis.io/scopes/ebay/ebay-scopes/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Ebay Plans Pricing](https://apis.io/plans/ebay/ebay-plans-pricing/)
-- [Ebay Price Estimates](https://apis.io/plans/ebay/ebay-price-estimates/)
+- [eBay Plans Pricing](https://apis.io/plans/ebay/ebay-plans-pricing/)
+- [eBay Price Estimates](https://apis.io/plans/ebay/ebay-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Ebay Rate Limits](https://apis.io/rate-limits/ebay/ebay-rate-limits/)
+- [eBay Rate Limits](https://apis.io/rate-limits/ebay/ebay-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Ebay Finops](https://apis.io/finops/ebay/ebay-finops/)
+- [eBay Finops](https://apis.io/finops/ebay/ebay-finops/)
 
 ## Where to find this API
 
@@ -275,18 +314,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 49.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 53.4 |
+| Contract quality | 61.1 |
 | Contract governance | 9.8 |
-| Operational transparency | 42.1 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 57.1 |
-| Access clarity | 42.1 |
+| Access clarity | 40.4 |
 
-**Agent readiness 32.0** — agent-ready
+**Agent readiness 29.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -297,7 +336,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -311,8 +350,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ebay/](https://apis.io/providers/ebay/).
 
