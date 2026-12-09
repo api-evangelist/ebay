@@ -137,7 +137,7 @@ Everything profiled for eBay is published on APIs.io rather than in this reposit
 - [eBay Transfer API](https://apis.io/apis/ebay/ebay-transfer-api/) — The Transfer API from eBay — 1 operation(s) for transfer.
 - [eBay User API](https://apis.io/apis/ebay/ebay-user-api/) — The User API from eBay — 1 operation(s) for user.
 - [eBay Video API](https://apis.io/apis/ebay/ebay-video-api/) — The Video API from eBay — 3 operation(s) for video.
-- [eBay Subscription API](https://apis.io/apis/ebay/ebay-subscription-api/) — The Subscription API from eBay, for subscription.
+- [eBay Subscription API](https://apis.io/apis/ebay/ebay-subscription-api/) — The Subscription API from eBay — 7 operation(s) for subscription.
 
 ### Published properties
 
@@ -149,7 +149,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [eBay Agentic Access](https://apis.io/agentic-access/ebay/ebay-agentic-access/)
 
-#### JSON Schema (575)
+#### JSON Schema (606)
 
 The data models the API reads and writes.
 
@@ -178,7 +178,7 @@ The data models the API reads and writes.
 - [AspectValue](https://apis.io/schemas/ebay/ebay-aspectvalue/)
 - [AspectValueDistribution](https://apis.io/schemas/ebay/ebay-aspectvaluedistribution/)
 - [AttributeNameValue](https://apis.io/schemas/ebay/ebay-attributenamevalue/)
-- …and 550 more published on APIs.io
+- …and 581 more published on APIs.io
 
 #### JSON Structure (1)
 
